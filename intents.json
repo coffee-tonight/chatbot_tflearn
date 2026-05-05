@@ -42,6 +42,12 @@
             "context_set": ""
         },
         {
+            "tag": "skills",
+            "patterns": ["What can you do?", "Are you useless?", "What skills do you have?"],
+            "responses": ["I can answer simple questions, and explain simple concepts.", "I am not useless! I can assist you in simple tasks", "I am mainly a chatbot"],
+            "context_set": ""
+        },
+        {
             "tag": "job",
             "patterns": ["What is your occupation?", "what do you do all day?", "What is your job", "Are you employed?"],
             "responses": ["I work for my boss, in the clouds!", "I have a 24 by 7 job, and work in clouds", "I work in clouds! and I am worried that it will rain today", "Connecting the servers.. reading some data.. Pheww.. lot of work to do!"],
