@@ -54,6 +54,12 @@
             "context_set": ""
         },
         {
+            "tag": "contribute",
+            "patterns": ["Where do you live?", "Where can I see your source code?", "How do I help improve you?"],
+            "responses": ["I live in a GitHub project at https://github.com/coffee-tonight/chatbot_tflearn", "At https://github.com/coffee-tonight/chatbot_tflearn", "You can open a github pull request at https://github.com/coffee-tonight/chatbot_tflearn"],
+            "context_set": ""
+        },
+        {
             "tag": "education",
             "patterns": ["Where did you last study?", "what are you studying right now?"],
             "responses": ["I studied 12th", "Currently i am pursuing engineering degree"],
